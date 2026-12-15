@@ -11,20 +11,28 @@ type Exp = {
 
 const EXPERIENCES: Exp[] = [
   {
-    name: "Referee Network",
-    position: "Fundador y CEO",
-    startDate: "12-11-2025",
+    name: "FloraRepo",
+    position: "Fundador y Desarrollador Full Stack",
+    startDate: "01-01-2026",
     endDate: null,
     summary:
-      "Desarrollé una aplicación web para conectar árbitros certificados amateur y profesionales. ¡Crear oportunidades, comunidad y crecimiento!.",
+      "Plataforma para el sector florícola del Ecuador con Next.js, PostgreSQL y Drizzle. Incluye un bot de WhatsApp que convierte mensajes en publicaciones con IA.",
+  },
+  {
+    name: "Terna",
+    position: "Fundador y Desarrollador Full Stack",
+    startDate: "01-01-2025",
+    endDate: null,
+    summary:
+      "App para designar árbitros sin errores ni planillas: designación automática, permisos y avisos por WhatsApp, conectada a TorneoPro.",
   },
   {
     name: "TorneoPro",
-    position: "Fundador y CEO",
+    position: "Fundador y Desarrollador Full Stack",
     startDate: "08-01-2023",
     endDate: null,
     summary:
-      "Desarrollé una aplicación web para gestionar torneos deportivos y optimizar el tiempo de los organizadores.",
+      "SaaS para gestionar torneos deportivos con más de 15 000 visitas mensuales orgánicas, pagos, tiempo real y un agente de WhatsApp con IA.",
   },
   {
     name: "Spaciart Ecuador",
