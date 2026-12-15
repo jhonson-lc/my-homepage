@@ -21,25 +21,7 @@ const works: Work[] = [
       "App para designar árbitros sin errores ni planillas: designación automática, permisos y avisos por WhatsApp.",
     platform: ["Windows", "macOS", "Linux", "iOS", "Android"],
     siteurl: "https://terna.torneopro.com/",
-  },
-  {
-    id: "referee-network",
-    type: "work",
-    title: "Red de Árbitros",
-    build: [
-      "astro",
-      "next.js",
-      "tailwindcss",
-      "framer-motion",
-      "typescript",
-      "prisma orm",
-      "supabase",
-    ],
-    description: "A system to connect certified referees.",
-    platform: ["Windows", "macOS", "Linux", "iOS", "Android"],
-    siteurl: "https://redrefereenetwork.com/",
-    thumbnail:
-      "https://dsiqosuglezokxtcfjks.supabase.co/storage/v1/object/public/referee/og-image.webp",
+    thumbnail: "/images/works/terna.png",
   },
   {
     id: "torneo-pro",
@@ -57,8 +39,7 @@ const works: Work[] = [
     description: "A system to manage tournaments",
     platform: ["Windows", "macOS", "Linux", "iOS", "Android"],
     siteurl: "https://torneopro.com/",
-    video:
-      "https://res.cloudinary.com/jhonsonlcdev/video/upload/v1692326343/TorneoPro/MainVideo_i0kfgo.mp4",
+    thumbnail: "/images/works/torneopro.jpg",
   },
   {
     id: "sistema-empleos",
