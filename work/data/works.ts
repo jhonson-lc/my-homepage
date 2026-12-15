@@ -2,6 +2,27 @@ import { Work } from "work/types";
 
 const works: Work[] = [
   {
+    id: "florarepo",
+    type: "work",
+    title: "FloraRepo",
+    build: ["next.js", "tailwindcss", "typescript", "drizzle orm", "postgresql", "better auth"],
+    description:
+      "Plataforma para el sector florícola del Ecuador: conecta fincas, comercializadoras y compradores, con bot de WhatsApp e IA.",
+    platform: ["Windows", "macOS", "Linux", "iOS", "Android"],
+    siteurl: "https://florarepo.com/",
+    thumbnail: "/images/works/florarepo.png",
+  },
+  {
+    id: "terna",
+    type: "work",
+    title: "Terna",
+    build: ["next.js", "tailwindcss", "typescript", "prisma orm", "supabase", "playwright"],
+    description:
+      "App para designar árbitros sin errores ni planillas: designación automática, permisos y avisos por WhatsApp.",
+    platform: ["Windows", "macOS", "Linux", "iOS", "Android"],
+    siteurl: "https://terna.torneopro.com/",
+  },
+  {
     id: "referee-network",
     type: "work",
     title: "Red de Árbitros",
@@ -35,7 +56,7 @@ const works: Work[] = [
     ],
     description: "A system to manage tournaments",
     platform: ["Windows", "macOS", "Linux", "iOS", "Android"],
-    siteurl: "https://torneopro.app/",
+    siteurl: "https://torneopro.com/",
     video:
       "https://res.cloudinary.com/jhonsonlcdev/video/upload/v1692326343/TorneoPro/MainVideo_i0kfgo.mp4",
   },
